@@ -1,7 +1,7 @@
-### 정신이 아득해지는 멀티 로그라이크 먹방 게임<br>
+### 정신이 아득해지는 멀티 로그라이크 먹방 게임을 만들자<br>
 ![](https://postfiles.pstatic.net/MjAxNzEyMjVfMTc3/MDAxNTE0MjExNTM2MjQy.bF5VYIEff-wIQ92KuH3Nj83mJvilqKwLaNn3QhoGIC4g.n5JtbgultexgiDpNlg73cxy9nwuAOzomzY16mS7d004g.PNG.denire56/%EC%BA%A1%EC%B2%98.PNG?type=w966)
 
-> 배고프면 일단 먹어야지 
+> 밥
 
 
 ***
@@ -25,14 +25,21 @@
 ![](https://img00.deviantart.net/e32f/i/2012/136/2/6/creating_a_dungeon_by_noahbradley-d4zzrf9.jpg)
 <br>
 
-던전의 최상층부, 아직까지는 사람의 손길이 닿은 흔적이 있는 돌벽으로 지어진 곳.
+던전의 최상층부, 돌벽으로 꾸며짐
 
-슬라임, 쥐 출몰
+슬라임, 쥐, ?
 
-4층까지 존재
+4층까지 존재, 4층에 보스몹
 
 
 **2지역**
+<br>
+![](https://cdn.discordapp.com/attachments/394819353557729282/394839432286437376/dungeon.png)
+<br>
+
+다음 지역, 존나 기괴함
+
+8층까지 존재, 8층에 보스몹
 
 **3지역**
 
